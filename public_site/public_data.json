@@ -1,33 +1,26 @@
 {
-  "generated_date": "2026-11-28",
-  "range_start": "2026-10-30",
-  "range_end": "2026-11-28",
-  "posts": 523,
+  "generated_date": "2026-11-29",
+  "range_start": "2026-10-31",
+  "range_end": "2026-11-29",
+  "posts": 525,
   "sentiment": {
-    "positive": 102,
-    "neutral": 323,
+    "positive": 103,
+    "neutral": 324,
     "negative": 98
   },
   "negative_categories": {
-    "其他/偷跑权益残留/无意义评论": 12,
+    "其他/偷跑权益残留/无意义评论": 11,
     "内容品质": 63,
     "性能优化": 12,
-    "技术故障（严重恶性BUG）": 11
+    "技术故障（严重恶性BUG）": 12
   },
   "negative_risk_levels": {
-    "中风险": 16,
-    "低风险": 78,
-    "较高风险": 3,
+    "中风险": 17,
+    "低风险": 76,
+    "较高风险": 4,
     "高风险": 1
   },
   "daily": [
-    {
-      "date": "2026-10-30",
-      "posts": 20,
-      "positive": 5,
-      "neutral": 12,
-      "negative": 3
-    },
     {
       "date": "2026-10-31",
       "posts": 15,
@@ -163,9 +156,9 @@
     },
     {
       "date": "2026-11-19",
-      "posts": 9,
+      "posts": 10,
       "positive": 3,
-      "neutral": 5,
+      "neutral": 6,
       "negative": 1
     },
     {
@@ -191,16 +184,16 @@
     },
     {
       "date": "2026-11-23",
-      "posts": 20,
+      "posts": 19,
       "positive": 4,
-      "neutral": 11,
+      "neutral": 10,
       "negative": 5
     },
     {
       "date": "2026-11-24",
-      "posts": 13,
+      "posts": 14,
       "positive": 6,
-      "neutral": 4,
+      "neutral": 5,
       "negative": 3
     },
     {
@@ -212,24 +205,31 @@
     },
     {
       "date": "2026-11-26",
-      "posts": 27,
-      "positive": 3,
+      "posts": 28,
+      "positive": 4,
       "neutral": 21,
       "negative": 3
     },
     {
       "date": "2026-11-27",
-      "posts": 11,
-      "positive": 0,
-      "neutral": 9,
+      "posts": 15,
+      "positive": 1,
+      "neutral": 12,
       "negative": 2
     },
     {
       "date": "2026-11-28",
-      "posts": 3,
+      "posts": 13,
+      "positive": 4,
+      "neutral": 8,
+      "negative": 1
+    },
+    {
+      "date": "2026-11-29",
+      "posts": 6,
       "positive": 1,
-      "neutral": 2,
-      "negative": 0
+      "neutral": 3,
+      "negative": 2
     }
   ]
 }
