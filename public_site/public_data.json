@@ -1,33 +1,26 @@
 {
-  "generated_date": "2026-12-05",
-  "range_start": "2026-11-06",
-  "range_end": "2026-12-05",
-  "posts": 591,
+  "generated_date": "2026-12-06",
+  "range_start": "2026-11-07",
+  "range_end": "2026-12-06",
+  "posts": 587,
   "sentiment": {
-    "positive": 106,
-    "neutral": 385,
-    "negative": 100
+    "positive": 105,
+    "neutral": 383,
+    "negative": 99
   },
   "negative_categories": {
     "其他/偷跑权益残留/无意义评论": 12,
-    "内容品质": 64,
+    "内容品质": 63,
     "性能优化": 14,
     "技术故障（严重恶性BUG）": 10
   },
   "negative_risk_levels": {
     "中风险": 17,
-    "低风险": 80,
+    "低风险": 79,
     "较高风险": 2,
     "高风险": 1
   },
   "daily": [
-    {
-      "date": "2026-11-06",
-      "posts": 13,
-      "positive": 1,
-      "neutral": 11,
-      "negative": 1
-    },
     {
       "date": "2026-11-07",
       "posts": 28,
@@ -177,9 +170,9 @@
     },
     {
       "date": "2026-11-28",
-      "posts": 18,
+      "posts": 19,
       "positive": 5,
-      "neutral": 11,
+      "neutral": 12,
       "negative": 2
     },
     {
@@ -191,16 +184,16 @@
     },
     {
       "date": "2026-11-30",
-      "posts": 23,
+      "posts": 22,
       "positive": 3,
-      "neutral": 18,
+      "neutral": 17,
       "negative": 2
     },
     {
       "date": "2026-12-01",
-      "posts": 21,
+      "posts": 22,
       "positive": 4,
-      "neutral": 12,
+      "neutral": 13,
       "negative": 5
     },
     {
@@ -212,23 +205,30 @@
     },
     {
       "date": "2026-12-03",
-      "posts": 15,
+      "posts": 14,
       "positive": 2,
-      "neutral": 12,
+      "neutral": 11,
       "negative": 1
     },
     {
       "date": "2026-12-04",
-      "posts": 39,
+      "posts": 42,
       "positive": 1,
-      "neutral": 37,
+      "neutral": 40,
       "negative": 1
     },
     {
       "date": "2026-12-05",
-      "posts": 1,
+      "posts": 5,
       "positive": 0,
-      "neutral": 1,
+      "neutral": 5,
+      "negative": 0
+    },
+    {
+      "date": "2026-12-06",
+      "posts": 2,
+      "positive": 0,
+      "neutral": 2,
       "negative": 0
     }
   ]
