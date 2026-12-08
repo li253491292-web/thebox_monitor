@@ -1,33 +1,26 @@
 {
-  "generated_date": "2026-12-07",
-  "range_start": "2026-11-08",
-  "range_end": "2026-12-07",
-  "posts": 576,
+  "generated_date": "2026-12-08",
+  "range_start": "2026-11-09",
+  "range_end": "2026-12-08",
+  "posts": 580,
   "sentiment": {
-    "positive": 102,
-    "neutral": 379,
-    "negative": 95
+    "positive": 97,
+    "neutral": 393,
+    "negative": 90
   },
   "negative_categories": {
-    "其他/偷跑权益残留/无意义评论": 12,
-    "内容品质": 59,
+    "其他/偷跑权益残留/无意义评论": 10,
+    "内容品质": 56,
     "性能优化": 14,
     "技术故障（严重恶性BUG）": 10
   },
   "negative_risk_levels": {
-    "中风险": 16,
-    "低风险": 77,
+    "中风险": 15,
+    "低风险": 73,
     "较高风险": 1,
     "高风险": 1
   },
   "daily": [
-    {
-      "date": "2026-11-08",
-      "posts": 14,
-      "positive": 5,
-      "neutral": 4,
-      "negative": 5
-    },
     {
       "date": "2026-11-09",
       "posts": 22,
@@ -170,23 +163,23 @@
     },
     {
       "date": "2026-11-29",
-      "posts": 25,
+      "posts": 26,
       "positive": 4,
-      "neutral": 16,
+      "neutral": 17,
       "negative": 5
     },
     {
       "date": "2026-11-30",
-      "posts": 24,
+      "posts": 26,
       "positive": 4,
-      "neutral": 18,
+      "neutral": 20,
       "negative": 2
     },
     {
       "date": "2026-12-01",
-      "posts": 22,
+      "posts": 23,
       "positive": 4,
-      "neutral": 13,
+      "neutral": 14,
       "negative": 5
     },
     {
@@ -219,16 +212,23 @@
     },
     {
       "date": "2026-12-06",
-      "posts": 11,
+      "posts": 14,
       "positive": 0,
-      "neutral": 11,
+      "neutral": 14,
       "negative": 0
     },
     {
       "date": "2026-12-07",
-      "posts": 5,
+      "posts": 12,
       "positive": 0,
-      "neutral": 5,
+      "neutral": 12,
+      "negative": 0
+    },
+    {
+      "date": "2026-12-08",
+      "posts": 4,
+      "positive": 0,
+      "neutral": 4,
       "negative": 0
     }
   ]
