@@ -1,11 +1,11 @@
 {
-  "generated_date": "2026-12-16",
-  "range_start": "2026-11-17",
-  "range_end": "2026-12-16",
-  "posts": 698,
+  "generated_date": "2026-12-17",
+  "range_start": "2026-11-18",
+  "range_end": "2026-12-17",
+  "posts": 700,
   "sentiment": {
     "positive": 121,
-    "neutral": 413,
+    "neutral": 415,
     "negative": 164
   },
   "negative_categories": {
@@ -17,17 +17,10 @@
   "negative_risk_levels": {
     "中风险": 13,
     "低风险": 147,
-    "较高风险": 2,
-    "高风险": 2
+    "较高风险": 3,
+    "高风险": 1
   },
   "daily": [
-    {
-      "date": "2026-11-17",
-      "posts": 13,
-      "positive": 3,
-      "neutral": 7,
-      "negative": 3
-    },
     {
       "date": "2026-11-18",
       "posts": 14,
@@ -212,24 +205,31 @@
     },
     {
       "date": "2026-12-14",
-      "posts": 30,
+      "posts": 28,
       "positive": 1,
-      "neutral": 21,
+      "neutral": 19,
       "negative": 8
     },
     {
       "date": "2026-12-15",
-      "posts": 15,
+      "posts": 18,
       "positive": 2,
-      "neutral": 9,
+      "neutral": 12,
       "negative": 4
     },
     {
       "date": "2026-12-16",
-      "posts": 5,
+      "posts": 15,
       "positive": 1,
-      "neutral": 2,
-      "negative": 2
+      "neutral": 9,
+      "negative": 5
+    },
+    {
+      "date": "2026-12-17",
+      "posts": 4,
+      "positive": 3,
+      "neutral": 1,
+      "negative": 0
     }
   ]
 }
