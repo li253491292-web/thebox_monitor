@@ -1,32 +1,25 @@
 {
-  "generated_date": "2026-12-26",
-  "range_start": "2026-11-27",
-  "range_end": "2026-12-26",
-  "posts": 1051,
+  "generated_date": "2026-12-27",
+  "range_start": "2026-11-28",
+  "range_end": "2026-12-27",
+  "posts": 1066,
   "sentiment": {
-    "positive": 203,
-    "neutral": 595,
-    "negative": 253
+    "positive": 204,
+    "neutral": 607,
+    "negative": 255
   },
   "negative_categories": {
     "其他/偷跑权益残留/无意义评论": 38,
-    "内容品质": 157,
-    "性能优化": 32,
+    "内容品质": 158,
+    "性能优化": 33,
     "技术故障（严重恶性BUG）": 26
   },
   "negative_risk_levels": {
-    "中风险": 15,
-    "低风险": 236,
-    "较高风险": 2
+    "中风险": 14,
+    "低风险": 237,
+    "较高风险": 4
   },
   "daily": [
-    {
-      "date": "2026-11-27",
-      "posts": 16,
-      "positive": 1,
-      "neutral": 12,
-      "negative": 3
-    },
     {
       "date": "2026-11-28",
       "posts": 20,
@@ -176,16 +169,16 @@
     },
     {
       "date": "2026-12-19",
-      "posts": 48,
+      "posts": 50,
       "positive": 11,
-      "neutral": 30,
+      "neutral": 32,
       "negative": 7
     },
     {
       "date": "2026-12-20",
-      "posts": 46,
+      "posts": 47,
       "positive": 12,
-      "neutral": 20,
+      "neutral": 21,
       "negative": 14
     },
     {
@@ -197,37 +190,44 @@
     },
     {
       "date": "2026-12-22",
-      "posts": 51,
+      "posts": 50,
       "positive": 11,
-      "neutral": 26,
+      "neutral": 25,
       "negative": 14
     },
     {
       "date": "2026-12-23",
-      "posts": 47,
+      "posts": 48,
       "positive": 7,
-      "neutral": 24,
+      "neutral": 25,
       "negative": 16
     },
     {
       "date": "2026-12-24",
-      "posts": 17,
-      "positive": 4,
-      "neutral": 8,
+      "posts": 15,
+      "positive": 3,
+      "neutral": 7,
       "negative": 5
     },
     {
       "date": "2026-12-25",
-      "posts": 24,
-      "positive": 2,
-      "neutral": 16,
+      "posts": 27,
+      "positive": 3,
+      "neutral": 18,
       "negative": 6
     },
     {
       "date": "2026-12-26",
-      "posts": 6,
-      "positive": 2,
-      "neutral": 2,
+      "posts": 22,
+      "positive": 3,
+      "neutral": 14,
+      "negative": 5
+    },
+    {
+      "date": "2026-12-27",
+      "posts": 11,
+      "positive": 1,
+      "neutral": 8,
       "negative": 2
     }
   ]
