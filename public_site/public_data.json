@@ -1,32 +1,25 @@
 {
-  "generated_date": "2026-12-28",
-  "range_start": "2026-11-29",
-  "range_end": "2026-12-28",
-  "posts": 1067,
+  "generated_date": "2026-12-29",
+  "range_start": "2026-11-30",
+  "range_end": "2026-12-29",
+  "posts": 1063,
   "sentiment": {
-    "positive": 202,
+    "positive": 200,
     "neutral": 608,
-    "negative": 257
+    "negative": 255
   },
   "negative_categories": {
-    "其他/偷跑权益残留/无意义评论": 40,
-    "内容品质": 157,
-    "性能优化": 33,
+    "其他/偷跑权益残留/无意义评论": 39,
+    "内容品质": 158,
+    "性能优化": 31,
     "技术故障（严重恶性BUG）": 27
   },
   "negative_risk_levels": {
-    "中风险": 13,
-    "低风险": 241,
+    "中风险": 10,
+    "低风险": 242,
     "较高风险": 3
   },
   "daily": [
-    {
-      "date": "2026-11-29",
-      "posts": 26,
-      "positive": 5,
-      "neutral": 15,
-      "negative": 6
-    },
     {
       "date": "2026-11-30",
       "posts": 29,
@@ -155,9 +148,9 @@
     },
     {
       "date": "2026-12-18",
-      "posts": 105,
+      "posts": 106,
       "positive": 24,
-      "neutral": 58,
+      "neutral": 59,
       "negative": 23
     },
     {
@@ -169,17 +162,17 @@
     },
     {
       "date": "2026-12-20",
-      "posts": 48,
+      "posts": 49,
       "positive": 12,
-      "neutral": 21,
+      "neutral": 22,
       "negative": 15
     },
     {
       "date": "2026-12-21",
-      "posts": 64,
+      "posts": 67,
       "positive": 15,
-      "neutral": 35,
-      "negative": 14
+      "neutral": 37,
+      "negative": 15
     },
     {
       "date": "2026-12-22",
@@ -211,24 +204,31 @@
     },
     {
       "date": "2026-12-26",
-      "posts": 25,
-      "positive": 4,
+      "posts": 24,
+      "positive": 3,
       "neutral": 15,
       "negative": 6
     },
     {
       "date": "2026-12-27",
-      "posts": 18,
-      "positive": 3,
-      "neutral": 10,
+      "posts": 20,
+      "positive": 4,
+      "neutral": 11,
       "negative": 5
     },
     {
       "date": "2026-12-28",
-      "posts": 6,
+      "posts": 13,
+      "positive": 3,
+      "neutral": 9,
+      "negative": 1
+    },
+    {
+      "date": "2026-12-29",
+      "posts": 9,
       "positive": 2,
-      "neutral": 4,
-      "negative": 0
+      "neutral": 5,
+      "negative": 2
     }
   ]
 }
